@@ -1,0 +1,733 @@
+account_id,name,channel,plan,signup_month,churn_month
+A0001,Riverbend Plumbing,organic,starter,2025-11,
+A0002,Silverline HVAC Services,organic,starter,2025-11,
+A0003,Oakridge Climate Control,paid_search,starter,2025-11,
+A0004,Redstone Pipe & Boiler,partners,starter,2025-11,
+A0005,Redstone Heating & Cooling,paid_search,starter,2025-11,
+A0006,Brookside Plumbing,organic,starter,2025-11,
+A0007,Summit Pipe & Boiler,paid_search,growth,2025-11,
+A0008,Oakridge Pipe & Boiler,organic,starter,2025-11,
+A0009,Granite Air Systems,organic,growth,2025-11,
+A0010,Redstone Electrical,outbound,growth,2025-11,2026-04
+A0011,Silverline Mechanical,organic,starter,2025-11,2026-08
+A0012,Oakridge Plumbing,paid_search,starter,2025-11,2026-10
+A0013,Ironwood Drain Co,organic,starter,2025-11,2026-01
+A0014,Hilltop Air Systems,paid_search,growth,2025-11,2026-03
+A0015,Cedar Plumbing,organic,starter,2025-11,
+A0016,Oakridge Heating & Cooling,outbound,growth,2025-11,2026-04
+A0017,Cedar Home Services,organic,starter,2025-11,2026-10
+A0018,Cedar Air Systems,partners,starter,2025-11,2026-09
+A0019,Eastgate Electrical,organic,starter,2025-11,
+A0020,Ironwood Plumbing,organic,growth,2025-11,
+A0021,Harbor Drain Co,paid_search,starter,2025-11,
+A0022,Sterling Drain Co,organic,starter,2025-11,
+A0023,Redstone HVAC Services,organic,starter,2025-11,2026-09
+A0024,Eastgate Heating & Cooling,partners,starter,2025-11,
+A0025,Westfield Electrical,paid_search,starter,2025-11,
+A0026,Riverbend Mechanical,paid_search,starter,2025-11,
+A0027,Brookside Drain Co,partners,pro,2025-11,
+A0028,Bluewater Heating & Cooling,organic,starter,2025-11,
+A0029,Summit Air Systems,outbound,growth,2025-11,
+A0030,Brookside Plumbing 2,organic,starter,2025-11,
+A0031,Lakeview Pipe & Boiler,paid_search,starter,2025-11,
+A0032,Fairview Air Systems,paid_search,pro,2025-11,
+A0033,Cedar Mechanical,organic,starter,2025-11,
+A0034,Westfield Home Services,organic,starter,2025-11,2026-09
+A0035,Lakeview Climate Control,paid_search,starter,2025-11,
+A0036,Silverline Home Services,paid_search,growth,2025-11,
+A0037,Maple Climate Control,partners,growth,2025-11,
+A0038,Brookside Climate Control,organic,growth,2025-11,
+A0039,Lakeview HVAC Services,organic,starter,2025-11,2026-09
+A0040,Silverline Mechanical 2,paid_search,starter,2025-11,
+A0041,Maple Mechanical,organic,starter,2025-11,
+A0042,Cedar Air Systems 2,paid_search,pro,2025-11,2026-07
+A0043,Redstone Mechanical,organic,starter,2025-11,2026-01
+A0044,Fairview Heating & Cooling,organic,growth,2025-11,
+A0045,Oakridge Plumbing 2,paid_search,growth,2025-11,2026-11
+A0046,Ironwood Electrical,partners,growth,2025-11,2026-09
+A0047,Bluewater Mechanical,paid_search,starter,2025-11,2026-10
+A0048,Pinecrest Electrical,outbound,pro,2025-11,
+A0049,Harbor Pipe & Boiler,paid_search,starter,2025-11,2026-08
+A0050,Sterling Electrical,outbound,pro,2025-11,2025-12
+A0051,Summit Climate Control,organic,starter,2025-11,
+A0052,Lakeview HVAC Services 2,organic,pro,2025-11,
+A0053,Hilltop Air Systems 2,organic,starter,2025-11,
+A0054,Sterling Mechanical,paid_search,starter,2025-11,
+A0055,Silverline Electrical,partners,growth,2025-11,2026-01
+A0056,Cedar Electrical,paid_search,starter,2025-11,
+A0057,Harbor Mechanical,partners,starter,2025-11,
+A0058,Silverline Climate Control,organic,starter,2025-11,
+A0059,Brookside Heating & Cooling,partners,starter,2025-11,
+A0060,Silverline Mechanical 3,organic,growth,2025-11,
+A0061,Cedar Air Systems 3,partners,pro,2025-11,
+A0062,Maple Mechanical 2,paid_search,starter,2025-11,
+A0063,Redstone Climate Control,partners,growth,2025-11,
+A0064,Brookside HVAC Services,outbound,growth,2025-11,
+A0065,Cedar Air Systems 4,organic,starter,2025-11,2026-02
+A0066,Eastgate Plumbing,organic,starter,2025-11,
+A0067,Sterling Electrical 2,organic,growth,2025-11,
+A0068,Summit Drain Co,organic,starter,2025-11,
+A0069,Redstone Electrical 2,organic,growth,2025-11,
+A0070,Granite HVAC Services,outbound,growth,2025-11,
+A0071,Westfield Climate Control,organic,starter,2025-11,2026-03
+A0072,Silverline Pipe & Boiler,paid_search,starter,2025-11,2026-06
+A0073,Redstone Plumbing,outbound,starter,2025-11,2026-08
+A0074,Pinecrest Home Services,organic,growth,2025-11,
+A0075,Maple Drain Co,partners,pro,2025-11,
+A0076,Westfield Plumbing,outbound,growth,2025-11,
+A0077,Oakridge Home Services,partners,starter,2025-11,
+A0078,Oakridge Pipe & Boiler 2,paid_search,growth,2025-11,
+A0079,Cedar Heating & Cooling,organic,growth,2025-11,
+A0080,Maple Pipe & Boiler,paid_search,pro,2025-11,
+A0081,Summit Electrical,paid_search,starter,2025-11,
+A0082,Eastgate Climate Control,organic,pro,2025-11,
+A0083,Pinecrest Home Services 2,organic,starter,2025-11,
+A0084,Northside Heating & Cooling,organic,starter,2025-11,2026-01
+A0085,Ironwood HVAC Services,paid_search,starter,2025-11,
+A0086,Granite Mechanical,organic,growth,2025-11,
+A0087,Eastgate HVAC Services,partners,pro,2025-11,
+A0088,Harbor Drain Co 2,organic,growth,2025-11,2026-02
+A0089,Northside Plumbing,outbound,pro,2025-11,
+A0090,Riverbend Plumbing 2,partners,growth,2025-11,
+A0091,Eastgate Pipe & Boiler,organic,starter,2025-11,
+A0092,Pinecrest Home Services 3,organic,starter,2025-11,
+A0093,Brookside Air Systems,organic,pro,2025-11,
+A0094,Sterling Electrical 3,outbound,growth,2025-11,
+A0095,Silverline HVAC Services 2,organic,starter,2025-11,
+A0096,Oakridge Electrical,partners,starter,2025-11,2026-07
+A0097,Eastgate HVAC Services 2,organic,starter,2025-11,2025-12
+A0098,Harbor Pipe & Boiler 2,outbound,pro,2025-11,
+A0099,Harbor Home Services,organic,pro,2025-11,
+A0100,Silverline Drain Co,paid_search,starter,2025-11,2026-09
+A0101,Silverline Climate Control 2,partners,starter,2025-11,
+A0102,Hilltop HVAC Services,partners,starter,2025-11,
+A0103,Summit Drain Co 2,organic,growth,2025-11,
+A0104,Brookside HVAC Services 2,paid_search,growth,2025-11,
+A0105,Silverline Climate Control 3,organic,growth,2025-11,
+A0106,Ironwood Home Services,paid_search,growth,2025-11,
+A0107,Lakeview HVAC Services 3,partners,starter,2025-11,2026-10
+A0108,Bluewater Plumbing,outbound,growth,2025-11,
+A0109,Fairview HVAC Services,paid_search,growth,2025-11,2026-01
+A0110,Eastgate Pipe & Boiler 2,organic,starter,2025-11,
+A0111,Maple Plumbing,organic,starter,2025-11,2026-03
+A0112,Silverline Home Services 2,paid_search,starter,2025-11,
+A0113,Brookside HVAC Services 3,paid_search,starter,2025-11,
+A0114,Eastgate Mechanical,organic,starter,2025-11,2026-04
+A0115,Maple Drain Co 2,paid_search,pro,2025-11,
+A0116,Hilltop Plumbing,outbound,growth,2025-11,2026-07
+A0117,Harbor Pipe & Boiler 3,paid_search,pro,2025-11,
+A0118,Sterling HVAC Services,paid_search,growth,2025-11,
+A0119,Pinecrest Heating & Cooling,partners,growth,2025-11,
+A0120,Harbor Drain Co 3,paid_search,starter,2025-11,
+A0121,Northside Air Systems,organic,growth,2025-11,2026-05
+A0122,Lakeview Heating & Cooling,partners,starter,2025-11,
+A0123,Bluewater Drain Co,organic,starter,2025-11,
+A0124,Granite Home Services,paid_search,starter,2025-11,
+A0125,Eastgate Electrical 2,organic,starter,2025-11,
+A0126,Lakeview Air Systems,organic,starter,2025-11,
+A0127,Bluewater Climate Control,paid_search,starter,2025-11,
+A0128,Granite Mechanical 2,paid_search,starter,2025-11,
+A0129,Ironwood Heating & Cooling,organic,growth,2025-11,2026-07
+A0130,Granite Air Systems 2,paid_search,starter,2025-11,
+A0131,Maple Drain Co 3,organic,growth,2025-11,
+A0132,Bluewater Plumbing 2,organic,starter,2025-11,2026-08
+A0133,Ironwood Climate Control,organic,starter,2025-11,
+A0134,Cedar Drain Co,outbound,pro,2025-11,
+A0135,Westfield Climate Control 2,organic,starter,2025-11,
+A0136,Hilltop HVAC Services 2,organic,starter,2025-11,2026-09
+A0137,Granite Climate Control,paid_search,starter,2025-11,
+A0138,Ironwood Home Services 2,organic,growth,2025-11,
+A0139,Silverline HVAC Services 3,organic,growth,2025-11,
+A0140,Cedar Drain Co 2,partners,growth,2025-11,
+A0141,Northside Electrical,partners,pro,2025-11,
+A0142,Ironwood Pipe & Boiler,paid_search,growth,2025-11,
+A0143,Silverline Mechanical 4,organic,pro,2025-11,
+A0144,Harbor Electrical,organic,starter,2025-11,
+A0145,Cedar Plumbing 2,paid_search,pro,2025-11,2026-01
+A0146,Redstone Pipe & Boiler 2,organic,growth,2025-11,
+A0147,Harbor Home Services 2,paid_search,starter,2025-11,2025-12
+A0148,Summit Plumbing,paid_search,growth,2025-11,
+A0149,Maple HVAC Services,outbound,growth,2025-11,2025-12
+A0150,Cedar Home Services 2,organic,starter,2025-11,2026-03
+A0151,Ironwood Climate Control 2,paid_search,growth,2025-11,2026-08
+A0152,Eastgate Heating & Cooling 2,organic,pro,2025-11,
+A0153,Granite Plumbing,paid_search,growth,2025-11,
+A0154,Redstone Mechanical 2,paid_search,pro,2025-11,
+A0155,Bluewater HVAC Services,organic,starter,2025-11,
+A0156,Oakridge HVAC Services,organic,growth,2025-11,
+A0157,Lakeview HVAC Services 4,organic,growth,2025-11,2026-06
+A0158,Summit Pipe & Boiler 2,organic,growth,2025-11,2026-02
+A0159,Granite Heating & Cooling,organic,starter,2025-11,2026-05
+A0160,Lakeview Heating & Cooling 2,organic,starter,2025-11,
+A0161,Riverbend Electrical,organic,starter,2025-11,
+A0162,Summit Plumbing 2,partners,pro,2025-11,
+A0163,Silverline Mechanical 5,organic,starter,2025-11,
+A0164,Sterling Air Systems,paid_search,starter,2025-11,2025-12
+A0165,Oakridge Air Systems,organic,starter,2025-11,
+A0166,Lakeview Drain Co,partners,growth,2025-11,
+A0167,Granite Plumbing 2,partners,pro,2025-11,
+A0168,Cedar HVAC Services,paid_search,starter,2025-11,
+A0169,Granite HVAC Services 2,paid_search,starter,2025-11,
+A0170,Riverbend Mechanical 2,partners,starter,2025-11,
+A0171,Oakridge Pipe & Boiler 3,outbound,growth,2025-11,
+A0172,Fairview Heating & Cooling 2,organic,pro,2025-11,
+A0173,Maple Home Services,paid_search,starter,2025-11,
+A0174,Oakridge Heating & Cooling 2,partners,pro,2025-11,
+A0175,Cedar Drain Co 3,organic,growth,2025-11,
+A0176,Harbor Mechanical 2,outbound,pro,2025-11,
+A0177,Harbor Pipe & Boiler 4,partners,growth,2025-11,
+A0178,Fairview Plumbing,partners,growth,2025-11,
+A0179,Granite Plumbing 3,organic,starter,2025-11,
+A0180,Pinecrest Drain Co,paid_search,starter,2025-11,2026-04
+A0181,Oakridge HVAC Services 2,outbound,growth,2025-11,
+A0182,Cedar Electrical 2,paid_search,growth,2025-11,
+A0183,Redstone Climate Control 2,paid_search,growth,2025-11,
+A0184,Eastgate Home Services,paid_search,starter,2025-11,2026-03
+A0185,Maple HVAC Services 2,organic,starter,2025-11,2026-10
+A0186,Eastgate Pipe & Boiler 3,organic,starter,2025-11,
+A0187,Redstone Climate Control 3,organic,starter,2025-11,2026-10
+A0188,Cedar Heating & Cooling 2,paid_search,starter,2025-11,2026-09
+A0189,Cedar Air Systems 5,paid_search,growth,2025-11,
+A0190,Lakeview Pipe & Boiler 2,organic,starter,2025-11,2026-08
+A0191,Sterling Climate Control,paid_search,pro,2025-11,
+A0192,Northside Plumbing 2,paid_search,starter,2025-11,2026-08
+A0193,Riverbend Air Systems,paid_search,starter,2025-11,
+A0194,Riverbend Pipe & Boiler,organic,pro,2025-11,
+A0195,Westfield Drain Co,outbound,pro,2025-11,
+A0196,Lakeview Heating & Cooling 3,organic,starter,2025-11,
+A0197,Summit Drain Co 3,paid_search,starter,2025-11,
+A0198,Pinecrest Drain Co 2,organic,starter,2025-11,
+A0199,Eastgate Drain Co,paid_search,starter,2025-11,2026-01
+A0200,Sterling Drain Co 2,organic,starter,2025-11,
+A0201,Sterling HVAC Services 2,partners,pro,2025-11,
+A0202,Granite Electrical,paid_search,pro,2025-11,
+A0203,Sterling Mechanical 2,partners,growth,2025-11,
+A0204,Harbor Drain Co 4,organic,starter,2025-11,2026-07
+A0205,Silverline Electrical 2,paid_search,starter,2025-11,2026-11
+A0206,Oakridge Plumbing 3,organic,starter,2025-11,
+A0207,Lakeview Home Services,partners,growth,2025-11,
+A0208,Ironwood Air Systems,outbound,pro,2025-11,
+A0209,Fairview Electrical,outbound,growth,2025-11,
+A0210,Fairview HVAC Services 2,partners,growth,2025-11,2026-03
+A0211,Bluewater Climate Control 2,organic,starter,2025-11,
+A0212,Lakeview Heating & Cooling 4,organic,starter,2025-11,2026-09
+A0213,Westfield Plumbing 2,partners,growth,2025-11,
+A0214,Eastgate Drain Co 2,paid_search,growth,2025-11,2026-01
+A0215,Sterling Mechanical 3,organic,starter,2025-11,2025-12
+A0216,Ironwood Mechanical,organic,starter,2025-11,2026-08
+A0217,Cedar Electrical 3,partners,growth,2025-11,
+A0218,Sterling Drain Co 3,paid_search,starter,2025-11,
+A0219,Riverbend Heating & Cooling,partners,growth,2025-11,2026-04
+A0220,Silverline Plumbing,organic,growth,2025-11,
+A0221,Harbor Heating & Cooling,paid_search,starter,2025-11,
+A0222,Summit HVAC Services,outbound,pro,2025-11,
+A0223,Pinecrest HVAC Services,partners,starter,2025-11,2026-08
+A0224,Pinecrest Air Systems,organic,growth,2025-11,
+A0225,Harbor Home Services 3,organic,growth,2025-11,
+A0226,Maple Pipe & Boiler 2,outbound,growth,2025-11,2026-06
+A0227,Pinecrest Drain Co 3,organic,starter,2025-11,
+A0228,Bluewater Electrical,outbound,pro,2025-11,
+A0229,Riverbend Air Systems 2,organic,growth,2025-11,2026-05
+A0230,Summit Home Services,paid_search,starter,2025-11,
+A0231,Sterling Home Services,paid_search,starter,2025-11,2026-08
+A0232,Westfield Plumbing 3,organic,starter,2025-11,2025-12
+A0233,Riverbend Home Services,organic,growth,2025-11,
+A0234,Hilltop Air Systems 3,organic,growth,2025-11,
+A0235,Eastgate Pipe & Boiler 4,paid_search,starter,2025-11,
+A0236,Riverbend Electrical 2,paid_search,starter,2025-11,
+A0237,Riverbend Heating & Cooling 2,paid_search,starter,2025-11,
+A0238,Brookside HVAC Services 4,organic,starter,2025-11,
+A0239,Sterling Pipe & Boiler,organic,starter,2025-11,
+A0240,Redstone Electrical 3,organic,starter,2025-11,
+A0241,Maple Drain Co 4,organic,starter,2025-11,
+A0242,Brookside Air Systems 2,outbound,starter,2025-11,2026-08
+A0243,Silverline Mechanical 6,paid_search,starter,2025-11,
+A0244,Brookside Heating & Cooling 2,outbound,starter,2025-11,
+A0245,Summit Heating & Cooling,organic,starter,2025-11,
+A0246,Granite HVAC Services 3,paid_search,starter,2025-11,
+A0247,Granite Pipe & Boiler,paid_search,growth,2025-11,
+A0248,Riverbend Mechanical 3,organic,starter,2025-11,
+A0249,Cedar Plumbing 3,organic,growth,2025-11,
+A0250,Summit Home Services 2,paid_search,starter,2025-11,
+A0251,Maple Heating & Cooling,organic,starter,2025-11,
+A0252,Silverline Home Services 3,paid_search,starter,2025-11,
+A0253,Oakridge Climate Control 2,outbound,pro,2025-11,
+A0254,Lakeview Electrical,organic,starter,2025-11,
+A0255,Westfield Pipe & Boiler,organic,growth,2025-11,
+A0256,Brookside Mechanical,outbound,pro,2025-11,
+A0257,Northside Drain Co,paid_search,starter,2025-11,2026-01
+A0258,Lakeview Drain Co 2,organic,growth,2025-11,
+A0259,Harbor Heating & Cooling 2,organic,growth,2025-11,2025-12
+A0260,Sterling Electrical 4,organic,pro,2025-11,
+A0261,Riverbend Plumbing 3,organic,starter,2025-11,
+A0262,Sterling HVAC Services 3,organic,starter,2025-11,2025-12
+A0263,Oakridge Drain Co,partners,pro,2025-11,2026-04
+A0264,Riverbend Plumbing 4,organic,starter,2025-11,
+A0265,Summit Electrical 2,paid_search,starter,2025-11,2026-05
+A0266,Westfield Air Systems,partners,starter,2025-11,2026-07
+A0267,Eastgate Heating & Cooling 3,organic,starter,2025-11,2026-05
+A0268,Fairview Climate Control,organic,starter,2025-11,2026-04
+A0269,Granite Heating & Cooling 2,organic,growth,2025-11,
+A0270,Riverbend Climate Control,partners,starter,2025-11,2026-08
+A0271,Hilltop Home Services,paid_search,growth,2025-11,
+A0272,Riverbend Heating & Cooling 3,organic,starter,2025-11,
+A0273,Pinecrest Mechanical,organic,growth,2025-11,
+A0274,Hilltop Electrical,outbound,growth,2025-11,
+A0275,Ironwood Electrical 2,organic,growth,2025-11,
+A0276,Brookside Plumbing 3,paid_search,starter,2025-11,
+A0277,Bluewater Plumbing 3,organic,starter,2025-11,2026-09
+A0278,Eastgate Home Services 2,paid_search,starter,2025-11,
+A0279,Redstone Mechanical 3,paid_search,starter,2025-11,2026-09
+A0280,Fairview Heating & Cooling 3,paid_search,growth,2025-11,
+A0281,Cedar Climate Control,organic,starter,2025-11,2026-10
+A0282,Maple Pipe & Boiler 3,organic,starter,2025-11,
+A0283,Redstone Climate Control 4,organic,growth,2025-11,2026-11
+A0284,Fairview Electrical 2,organic,growth,2025-11,
+A0285,Fairview Climate Control 2,outbound,pro,2025-11,
+A0286,Maple Plumbing 2,organic,pro,2025-11,
+A0287,Harbor Electrical 2,paid_search,starter,2025-11,
+A0288,Lakeview Plumbing,paid_search,starter,2025-11,
+A0289,Bluewater Mechanical 2,organic,starter,2025-11,
+A0290,Redstone Climate Control 5,organic,growth,2025-11,
+A0291,Maple Pipe & Boiler 4,organic,starter,2025-11,
+A0292,Granite Pipe & Boiler 2,organic,starter,2025-11,
+A0293,Hilltop HVAC Services 3,paid_search,growth,2025-11,
+A0294,Westfield Home Services 2,paid_search,starter,2025-11,
+A0295,Bluewater Electrical 2,organic,starter,2025-11,2026-01
+A0296,Fairview Drain Co,paid_search,starter,2025-11,2026-02
+A0297,Westfield Heating & Cooling,paid_search,growth,2025-11,
+A0298,Riverbend Home Services 2,paid_search,pro,2025-11,2026-05
+A0299,Lakeview Climate Control 2,organic,growth,2025-11,2026-02
+A0300,Lakeview Mechanical,partners,growth,2025-11,2026-05
+A0301,Silverline Air Systems,paid_search,growth,2025-11,
+A0302,Pinecrest Drain Co 4,outbound,growth,2025-11,
+A0303,Fairview Air Systems 2,outbound,pro,2025-11,
+A0304,Riverbend Heating & Cooling 4,organic,starter,2025-11,
+A0305,Sterling Pipe & Boiler 2,outbound,pro,2025-11,2026-07
+A0306,Silverline HVAC Services 4,organic,growth,2025-11,
+A0307,Pinecrest Electrical 2,outbound,growth,2025-11,
+A0308,Lakeview Mechanical 2,organic,growth,2025-11,
+A0309,Harbor Air Systems,paid_search,growth,2025-11,2025-12
+A0310,Granite Mechanical 3,partners,growth,2025-11,
+A0311,Ironwood Air Systems 2,partners,growth,2025-11,
+A0312,Maple Drain Co 5,organic,growth,2025-11,
+A0313,Maple Air Systems,paid_search,growth,2025-11,
+A0314,Granite Pipe & Boiler 3,organic,starter,2025-11,2026-04
+A0315,Eastgate Drain Co 3,paid_search,starter,2025-11,
+A0316,Harbor Climate Control,partners,pro,2025-11,
+A0317,Northside HVAC Services,paid_search,starter,2025-11,2026-03
+A0318,Summit Pipe & Boiler 3,paid_search,starter,2025-11,2026-05
+A0319,Sterling Electrical 5,organic,growth,2025-11,
+A0320,Fairview Pipe & Boiler,paid_search,starter,2025-11,
+A0321,Brookside Home Services,organic,growth,2025-11,
+A0322,Cedar Plumbing 4,paid_search,starter,2025-11,2026-05
+A0323,Harbor Mechanical 3,organic,starter,2025-11,
+A0324,Harbor Mechanical 4,organic,starter,2025-11,
+A0325,Northside Electrical 2,organic,starter,2025-11,2026-02
+A0326,Eastgate Mechanical 2,paid_search,starter,2025-11,2025-12
+A0327,Oakridge Electrical 2,paid_search,pro,2025-11,
+A0328,Fairview Heating & Cooling 4,paid_search,starter,2025-11,
+A0329,Summit Climate Control 2,outbound,growth,2025-11,2026-03
+A0330,Lakeview Drain Co 3,partners,starter,2025-11,2026-08
+A0331,Sterling Air Systems 2,organic,growth,2025-11,
+A0332,Lakeview Home Services 2,paid_search,growth,2025-11,
+A0333,Eastgate Home Services 3,paid_search,starter,2025-11,2026-04
+A0334,Maple Climate Control 2,paid_search,starter,2025-11,2026-02
+A0335,Summit Air Systems 2,organic,starter,2025-11,2026-08
+A0336,Oakridge Heating & Cooling 3,paid_search,starter,2025-11,2026-08
+A0337,Hilltop Heating & Cooling,paid_search,starter,2025-11,
+A0338,Ironwood Pipe & Boiler 2,organic,starter,2025-11,2026-04
+A0339,Brookside Pipe & Boiler,organic,starter,2025-11,
+A0340,Fairview Plumbing 2,organic,growth,2025-11,2026-07
+A0341,Pinecrest Plumbing,paid_search,starter,2025-11,2026-07
+A0342,Summit Heating & Cooling 2,partners,growth,2025-11,
+A0343,Brookside Home Services 2,partners,growth,2025-11,
+A0344,Northside Drain Co 2,organic,starter,2025-11,2026-07
+A0345,Ironwood Pipe & Boiler 3,paid_search,growth,2025-11,
+A0346,Granite Pipe & Boiler 4,partners,growth,2025-11,
+A0347,Bluewater Pipe & Boiler,paid_search,starter,2025-11,
+A0348,Ironwood Drain Co 2,outbound,pro,2025-11,
+A0349,Harbor Heating & Cooling 3,organic,starter,2025-11,2026-05
+A0350,Oakridge HVAC Services 3,organic,growth,2025-11,
+A0351,Hilltop HVAC Services 4,organic,starter,2025-11,2026-02
+A0352,Sterling Electrical 6,paid_search,pro,2025-11,
+A0353,Ironwood Mechanical 2,organic,growth,2025-11,
+A0354,Riverbend Heating & Cooling 5,partners,pro,2025-11,
+A0355,Fairview Plumbing 3,organic,growth,2025-11,
+A0356,Ironwood Pipe & Boiler 4,organic,growth,2025-11,
+A0357,Cedar Mechanical 2,organic,starter,2025-11,
+A0358,Sterling Electrical 7,organic,growth,2025-11,
+A0359,Cedar Home Services 3,paid_search,starter,2025-11,
+A0360,Riverbend Pipe & Boiler 2,paid_search,starter,2025-11,
+A0361,Westfield Pipe & Boiler 2,paid_search,growth,2025-11,
+A0362,Eastgate Pipe & Boiler 5,organic,starter,2025-11,
+A0363,Bluewater Pipe & Boiler 2,partners,growth,2025-11,2026-01
+A0364,Northside Air Systems 2,organic,starter,2025-11,
+A0365,Riverbend Home Services 3,paid_search,starter,2025-11,2026-08
+A0366,Hilltop Electrical 2,partners,pro,2025-11,
+A0367,Ironwood Air Systems 3,partners,pro,2025-11,
+A0368,Bluewater HVAC Services 2,paid_search,starter,2025-11,2026-08
+A0369,Eastgate Pipe & Boiler 6,paid_search,pro,2025-11,
+A0370,Maple Pipe & Boiler 5,organic,growth,2025-11,
+A0371,Oakridge Climate Control 3,partners,growth,2025-11,
+A0372,Hilltop Climate Control,partners,starter,2025-11,
+A0373,Ironwood Climate Control 3,partners,growth,2025-11,
+A0374,Pinecrest Home Services 4,organic,starter,2025-11,2026-06
+A0375,Silverline Electrical 3,paid_search,starter,2025-11,
+A0376,Summit Air Systems 3,outbound,growth,2025-11,
+A0377,Fairview Heating & Cooling 5,partners,starter,2025-11,
+A0378,Riverbend HVAC Services,paid_search,starter,2025-11,
+A0379,Hilltop HVAC Services 5,partners,growth,2025-11,
+A0380,Cedar Pipe & Boiler,partners,growth,2025-11,
+A0381,Riverbend Air Systems 3,outbound,growth,2025-11,
+A0382,Riverbend Heating & Cooling 6,organic,starter,2025-11,
+A0383,Oakridge Pipe & Boiler 4,partners,growth,2025-11,2026-06
+A0384,Oakridge Home Services 2,outbound,pro,2025-11,
+A0385,Silverline Drain Co 2,organic,starter,2025-11,2026-04
+A0386,Redstone HVAC Services 2,partners,growth,2025-11,
+A0387,Riverbend Climate Control 2,outbound,pro,2025-11,2026-03
+A0388,Silverline Mechanical 7,partners,starter,2025-11,
+A0389,Lakeview Home Services 3,organic,growth,2025-11,2026-04
+A0390,Ironwood Air Systems 4,paid_search,growth,2025-11,
+A0391,Bluewater Electrical 3,organic,starter,2025-11,2026-09
+A0392,Northside Mechanical,partners,pro,2025-11,
+A0393,Redstone Plumbing 2,organic,starter,2025-11,2026-04
+A0394,Harbor Mechanical 5,partners,pro,2025-11,
+A0395,Northside Plumbing 3,outbound,growth,2025-11,
+A0396,Ironwood Plumbing 2,organic,growth,2025-11,
+A0397,Riverbend Electrical 3,organic,starter,2025-11,2025-12
+A0398,Harbor Home Services 4,paid_search,starter,2025-11,2026-05
+A0399,Hilltop Home Services 2,organic,starter,2025-11,
+A0400,Westfield Mechanical,organic,starter,2025-11,2026-09
+A0401,Riverbend HVAC Services 2,organic,pro,2025-11,
+A0402,Lakeview Air Systems 2,partners,starter,2025-11,
+A0403,Redstone Plumbing 3,organic,starter,2025-11,
+A0404,Eastgate Electrical 3,paid_search,starter,2025-11,
+A0405,Westfield Climate Control 3,organic,growth,2025-11,2026-04
+A0406,Silverline Home Services 4,organic,growth,2025-11,2026-05
+A0407,Lakeview Home Services 4,paid_search,growth,2025-11,
+A0408,Redstone Electrical 4,organic,starter,2025-11,
+A0409,Fairview Mechanical,organic,starter,2025-11,
+A0410,Lakeview Pipe & Boiler 3,organic,starter,2025-11,2026-10
+A0411,Silverline Drain Co 3,organic,growth,2025-11,
+A0412,Sterling Air Systems 3,outbound,growth,2025-11,2026-08
+A0413,Oakridge Heating & Cooling 4,paid_search,pro,2025-11,
+A0414,Maple HVAC Services 3,partners,starter,2025-11,2026-05
+A0415,Pinecrest Air Systems 2,partners,growth,2025-11,
+A0416,Cedar Climate Control 2,partners,growth,2025-11,
+A0417,Westfield Drain Co 2,organic,starter,2025-11,
+A0418,Summit Mechanical,partners,starter,2025-11,2026-06
+A0419,Harbor Heating & Cooling 4,organic,growth,2025-11,
+A0420,Pinecrest Plumbing 2,organic,growth,2025-11,2026-11
+A0421,Northside Plumbing 4,paid_search,pro,2025-11,
+A0422,Fairview Pipe & Boiler 2,paid_search,starter,2025-11,
+A0423,Sterling Plumbing,organic,starter,2025-11,2026-08
+A0424,Ironwood Pipe & Boiler 5,organic,starter,2025-11,
+A0425,Bluewater Electrical 4,organic,starter,2025-11,
+A0426,Hilltop Mechanical,organic,starter,2025-11,
+A0427,Bluewater Drain Co 2,organic,growth,2025-11,
+A0428,Riverbend Air Systems 4,paid_search,starter,2025-11,2026-01
+A0429,Granite Pipe & Boiler 5,organic,starter,2025-11,
+A0430,Brookside Heating & Cooling 3,outbound,pro,2025-11,
+A0431,Northside Plumbing 5,organic,starter,2025-12,
+A0432,Bluewater Air Systems,organic,growth,2025-12,
+A0433,Riverbend HVAC Services 3,organic,starter,2025-12,
+A0434,Hilltop Drain Co,organic,growth,2025-12,
+A0435,Granite Drain Co,organic,growth,2025-12,
+A0436,Redstone Heating & Cooling 2,organic,starter,2025-12,2026-10
+A0437,Maple Heating & Cooling 2,organic,starter,2025-12,2026-01
+A0438,Maple Drain Co 6,organic,starter,2025-12,
+A0439,Redstone HVAC Services 3,organic,starter,2025-12,
+A0440,Sterling HVAC Services 4,paid_search,starter,2025-12,
+A0441,Westfield Drain Co 3,paid_search,growth,2025-12,
+A0442,Maple Home Services 2,paid_search,starter,2025-12,
+A0443,Ironwood HVAC Services 2,paid_search,starter,2025-12,
+A0444,Hilltop Electrical 3,paid_search,starter,2025-12,
+A0445,Ironwood Home Services 3,paid_search,pro,2025-12,
+A0446,Harbor Home Services 5,paid_search,starter,2025-12,
+A0447,Eastgate Plumbing 2,paid_search,starter,2025-12,
+A0448,Westfield Heating & Cooling 2,partners,pro,2025-12,
+A0449,Ironwood HVAC Services 3,partners,pro,2025-12,
+A0450,Pinecrest Air Systems 3,partners,starter,2025-12,
+A0451,Fairview Pipe & Boiler 3,partners,pro,2025-12,2026-10
+A0452,Cedar HVAC Services 2,outbound,pro,2025-12,
+A0453,Hilltop Heating & Cooling 2,outbound,pro,2025-12,
+A0454,Lakeview Air Systems 3,outbound,pro,2025-12,
+A0455,Westfield Home Services 3,organic,pro,2026-01,
+A0456,Northside Plumbing 6,organic,growth,2026-01,2026-08
+A0457,Lakeview Home Services 5,organic,starter,2026-01,
+A0458,Fairview Pipe & Boiler 4,organic,starter,2026-01,
+A0459,Harbor Plumbing,organic,starter,2026-01,2026-10
+A0460,Fairview Plumbing 4,organic,starter,2026-01,
+A0461,Bluewater Home Services,organic,starter,2026-01,2026-09
+A0462,Oakridge Plumbing 4,organic,growth,2026-01,
+A0463,Oakridge Climate Control 4,organic,growth,2026-01,
+A0464,Northside Plumbing 7,organic,growth,2026-01,
+A0465,Sterling Plumbing 2,organic,growth,2026-01,
+A0466,Harbor Climate Control 2,organic,growth,2026-01,
+A0467,Summit Mechanical 2,organic,starter,2026-01,
+A0468,Silverline Home Services 5,organic,starter,2026-01,2026-05
+A0469,Cedar Electrical 4,paid_search,growth,2026-01,
+A0470,Summit Home Services 3,paid_search,starter,2026-01,2026-06
+A0471,Eastgate Drain Co 4,paid_search,starter,2026-01,
+A0472,Granite Electrical 2,paid_search,starter,2026-01,
+A0473,Cedar Plumbing 5,paid_search,starter,2026-01,2026-11
+A0474,Cedar Air Systems 6,paid_search,starter,2026-01,2026-08
+A0475,Westfield HVAC Services,partners,pro,2026-01,
+A0476,Northside Drain Co 3,partners,starter,2026-01,2026-05
+A0477,Redstone Plumbing 4,partners,growth,2026-01,
+A0478,Lakeview Air Systems 4,outbound,pro,2026-01,
+A0479,Westfield Home Services 4,outbound,starter,2026-01,2026-06
+A0480,Pinecrest Pipe & Boiler,organic,starter,2026-02,
+A0481,Riverbend Mechanical 4,organic,starter,2026-02,
+A0482,Summit Electrical 3,organic,starter,2026-02,
+A0483,Riverbend Home Services 4,organic,starter,2026-02,
+A0484,Silverline Heating & Cooling,organic,starter,2026-02,
+A0485,Westfield Heating & Cooling 3,organic,starter,2026-02,2026-08
+A0486,Summit Climate Control 3,organic,pro,2026-02,
+A0487,Lakeview Climate Control 3,organic,growth,2026-02,
+A0488,Bluewater Electrical 5,organic,starter,2026-02,
+A0489,Redstone HVAC Services 4,paid_search,starter,2026-02,
+A0490,Granite Home Services 2,paid_search,pro,2026-02,2026-10
+A0491,Cedar Plumbing 6,paid_search,growth,2026-02,
+A0492,Redstone Mechanical 4,paid_search,starter,2026-02,
+A0493,Northside HVAC Services 2,paid_search,starter,2026-02,
+A0494,Bluewater Plumbing 4,paid_search,starter,2026-02,
+A0495,Lakeview Drain Co 4,paid_search,starter,2026-02,
+A0496,Oakridge Climate Control 5,paid_search,starter,2026-02,
+A0497,Eastgate Air Systems,paid_search,starter,2026-02,
+A0498,Westfield HVAC Services 2,partners,growth,2026-02,
+A0499,Maple Air Systems 2,partners,starter,2026-02,2026-03
+A0500,Redstone Heating & Cooling 3,partners,pro,2026-02,
+A0501,Bluewater Drain Co 3,partners,starter,2026-02,
+A0502,Granite Plumbing 4,outbound,pro,2026-02,
+A0503,Brookside Pipe & Boiler 2,organic,pro,2026-03,
+A0504,Lakeview Mechanical 3,organic,growth,2026-03,
+A0505,Riverbend Mechanical 5,organic,pro,2026-03,
+A0506,Lakeview Air Systems 5,organic,starter,2026-03,
+A0507,Ironwood Heating & Cooling 2,organic,starter,2026-03,2026-07
+A0508,Maple Home Services 3,organic,starter,2026-03,
+A0509,Harbor Mechanical 6,organic,starter,2026-03,
+A0510,Fairview HVAC Services 3,organic,starter,2026-03,
+A0511,Eastgate Climate Control 2,organic,starter,2026-03,2026-04
+A0512,Ironwood Pipe & Boiler 6,organic,starter,2026-03,
+A0513,Pinecrest HVAC Services 2,organic,starter,2026-03,
+A0514,Eastgate Drain Co 5,organic,starter,2026-03,
+A0515,Westfield Heating & Cooling 4,paid_search,starter,2026-03,2026-09
+A0516,Summit Home Services 4,paid_search,growth,2026-03,
+A0517,Sterling HVAC Services 5,paid_search,starter,2026-03,
+A0518,Hilltop Electrical 4,partners,starter,2026-03,
+A0519,Pinecrest Drain Co 5,partners,growth,2026-03,
+A0520,Eastgate Plumbing 3,partners,growth,2026-03,
+A0521,Sterling Pipe & Boiler 3,partners,starter,2026-03,
+A0522,Harbor Plumbing 2,partners,starter,2026-03,2026-11
+A0523,Eastgate Home Services 4,outbound,growth,2026-03,
+A0524,Silverline Drain Co 4,outbound,pro,2026-03,
+A0525,Maple Mechanical 3,outbound,growth,2026-03,
+A0526,Riverbend Air Systems 5,organic,starter,2026-04,2026-08
+A0527,Sterling Plumbing 3,organic,growth,2026-04,
+A0528,Ironwood HVAC Services 4,organic,starter,2026-04,
+A0529,Fairview Mechanical 2,organic,growth,2026-04,
+A0530,Summit HVAC Services 2,organic,growth,2026-04,
+A0531,Lakeview Electrical 2,organic,starter,2026-04,
+A0532,Northside Pipe & Boiler,organic,starter,2026-04,
+A0533,Harbor Pipe & Boiler 5,organic,growth,2026-04,
+A0534,Northside Heating & Cooling 2,organic,starter,2026-04,
+A0535,Oakridge Electrical 3,organic,pro,2026-04,
+A0536,Maple Pipe & Boiler 6,organic,starter,2026-04,
+A0537,Maple HVAC Services 4,paid_search,starter,2026-04,2026-09
+A0538,Summit Plumbing 3,paid_search,pro,2026-04,
+A0539,Westfield HVAC Services 3,paid_search,growth,2026-04,
+A0540,Brookside Pipe & Boiler 3,paid_search,growth,2026-04,
+A0541,Northside Electrical 3,paid_search,starter,2026-04,
+A0542,Fairview HVAC Services 4,paid_search,growth,2026-04,
+A0543,Fairview Drain Co 2,paid_search,starter,2026-04,
+A0544,Silverline Climate Control 4,paid_search,starter,2026-04,2026-09
+A0545,Riverbend Plumbing 5,paid_search,starter,2026-04,
+A0546,Summit HVAC Services 3,paid_search,starter,2026-04,
+A0547,Pinecrest Heating & Cooling 2,paid_search,growth,2026-04,
+A0548,Oakridge Plumbing 5,paid_search,starter,2026-04,2026-05
+A0549,Eastgate Home Services 5,partners,pro,2026-04,
+A0550,Bluewater Climate Control 3,partners,growth,2026-04,
+A0551,Bluewater Air Systems 2,partners,growth,2026-04,
+A0552,Ironwood Heating & Cooling 3,partners,growth,2026-04,
+A0553,Hilltop HVAC Services 6,outbound,pro,2026-04,
+A0554,Oakridge Pipe & Boiler 5,outbound,pro,2026-04,
+A0555,Cedar Heating & Cooling 3,outbound,pro,2026-04,
+A0556,Sterling Drain Co 4,outbound,pro,2026-04,
+A0557,Cedar Pipe & Boiler 2,outbound,growth,2026-04,
+A0558,Fairview Home Services,organic,starter,2026-05,
+A0559,Sterling Pipe & Boiler 4,organic,starter,2026-05,
+A0560,Westfield HVAC Services 4,organic,starter,2026-05,
+A0561,Bluewater Air Systems 3,organic,starter,2026-05,
+A0562,Redstone HVAC Services 5,organic,pro,2026-05,
+A0563,Granite Pipe & Boiler 6,organic,starter,2026-05,
+A0564,Cedar Mechanical 3,organic,starter,2026-05,2026-06
+A0565,Eastgate Electrical 4,organic,pro,2026-05,
+A0566,Ironwood HVAC Services 5,organic,starter,2026-05,
+A0567,Summit Drain Co 4,organic,starter,2026-05,
+A0568,Maple Drain Co 7,organic,starter,2026-05,
+A0569,Sterling Air Systems 4,paid_search,starter,2026-05,
+A0570,Harbor Climate Control 3,paid_search,pro,2026-05,
+A0571,Bluewater Electrical 6,paid_search,pro,2026-05,
+A0572,Northside Air Systems 3,paid_search,starter,2026-05,
+A0573,Silverline Home Services 6,paid_search,growth,2026-05,
+A0574,Sterling Heating & Cooling,paid_search,starter,2026-05,
+A0575,Harbor Heating & Cooling 5,paid_search,starter,2026-05,
+A0576,Eastgate Mechanical 3,paid_search,starter,2026-05,2026-08
+A0577,Eastgate Heating & Cooling 4,paid_search,starter,2026-05,
+A0578,Sterling Heating & Cooling 2,partners,starter,2026-05,
+A0579,Westfield Mechanical 2,partners,pro,2026-05,
+A0580,Oakridge Electrical 4,partners,pro,2026-05,2026-10
+A0581,Hilltop Mechanical 2,partners,pro,2026-05,
+A0582,Brookside Electrical,outbound,pro,2026-05,
+A0583,Granite Mechanical 4,outbound,pro,2026-05,
+A0584,Westfield Mechanical 3,outbound,starter,2026-05,
+A0585,Hilltop Mechanical 3,outbound,starter,2026-05,
+A0586,Ironwood Air Systems 5,outbound,pro,2026-05,
+A0587,Eastgate Drain Co 6,organic,starter,2026-06,
+A0588,Silverline HVAC Services 5,organic,starter,2026-06,2026-08
+A0589,Westfield Drain Co 4,organic,growth,2026-06,
+A0590,Sterling Drain Co 5,organic,growth,2026-06,
+A0591,Silverline Climate Control 5,organic,starter,2026-06,2026-07
+A0592,Ironwood Climate Control 4,organic,starter,2026-06,
+A0593,Silverline Drain Co 5,organic,starter,2026-06,2026-11
+A0594,Summit Home Services 5,paid_search,starter,2026-06,
+A0595,Eastgate Climate Control 3,paid_search,growth,2026-06,
+A0596,Sterling Electrical 8,paid_search,starter,2026-06,2026-08
+A0597,Lakeview Home Services 6,paid_search,starter,2026-06,
+A0598,Lakeview Plumbing 2,paid_search,starter,2026-06,
+A0599,Summit Home Services 6,paid_search,starter,2026-06,2026-09
+A0600,Silverline Air Systems 2,paid_search,starter,2026-06,
+A0601,Silverline Electrical 4,partners,pro,2026-06,
+A0602,Cedar Mechanical 4,partners,growth,2026-06,
+A0603,Silverline Climate Control 6,partners,growth,2026-06,
+A0604,Harbor Air Systems 2,outbound,pro,2026-06,
+A0605,Redstone Air Systems,outbound,growth,2026-06,
+A0606,Harbor Air Systems 3,outbound,growth,2026-06,2026-11
+A0607,Eastgate HVAC Services 3,outbound,pro,2026-06,2026-10
+A0608,Pinecrest HVAC Services 3,outbound,pro,2026-06,
+A0609,Riverbend HVAC Services 4,organic,starter,2026-07,
+A0610,Hilltop Home Services 3,organic,starter,2026-07,
+A0611,Cedar Climate Control 3,organic,starter,2026-07,
+A0612,Maple Plumbing 3,organic,starter,2026-07,
+A0613,Oakridge Drain Co 2,organic,starter,2026-07,
+A0614,Cedar Air Systems 7,organic,pro,2026-07,
+A0615,Bluewater Plumbing 5,paid_search,starter,2026-07,
+A0616,Fairview Pipe & Boiler 5,paid_search,pro,2026-07,
+A0617,Harbor Air Systems 4,paid_search,starter,2026-07,
+A0618,Bluewater Electrical 7,paid_search,growth,2026-07,
+A0619,Summit HVAC Services 4,paid_search,starter,2026-07,2026-08
+A0620,Silverline Air Systems 3,paid_search,starter,2026-07,2026-08
+A0621,Harbor Drain Co 5,paid_search,starter,2026-07,2026-11
+A0622,Riverbend Home Services 5,paid_search,starter,2026-07,
+A0623,Eastgate Climate Control 4,paid_search,growth,2026-07,
+A0624,Bluewater Heating & Cooling 2,paid_search,starter,2026-07,
+A0625,Sterling Mechanical 4,partners,growth,2026-07,
+A0626,Harbor Pipe & Boiler 6,partners,starter,2026-07,
+A0627,Redstone Climate Control 6,partners,growth,2026-07,
+A0628,Redstone Pipe & Boiler 3,partners,growth,2026-07,
+A0629,Eastgate Plumbing 4,outbound,starter,2026-07,
+A0630,Fairview Mechanical 3,organic,growth,2026-08,2026-09
+A0631,Brookside Plumbing 4,organic,pro,2026-08,
+A0632,Oakridge Plumbing 6,organic,starter,2026-08,2026-09
+A0633,Granite Drain Co 2,organic,starter,2026-08,
+A0634,Lakeview Air Systems 6,organic,starter,2026-08,
+A0635,Hilltop Home Services 4,organic,starter,2026-08,
+A0636,Ironwood Climate Control 5,organic,growth,2026-08,2026-10
+A0637,Ironwood Climate Control 6,organic,growth,2026-08,
+A0638,Pinecrest Climate Control,organic,starter,2026-08,2026-09
+A0639,Sterling Home Services 2,organic,starter,2026-08,2026-09
+A0640,Bluewater Electrical 8,organic,growth,2026-08,
+A0641,Eastgate Pipe & Boiler 7,organic,growth,2026-08,
+A0642,Pinecrest Home Services 5,organic,growth,2026-08,
+A0643,Harbor Electrical 3,paid_search,growth,2026-08,
+A0644,Oakridge Air Systems 2,paid_search,pro,2026-08,
+A0645,Oakridge Heating & Cooling 5,paid_search,pro,2026-08,
+A0646,Maple Mechanical 4,paid_search,growth,2026-08,
+A0647,Sterling Air Systems 5,paid_search,starter,2026-08,2026-10
+A0648,Oakridge Heating & Cooling 6,paid_search,starter,2026-08,
+A0649,Harbor Mechanical 7,paid_search,starter,2026-08,
+A0650,Sterling Home Services 3,partners,starter,2026-08,
+A0651,Pinecrest Drain Co 6,partners,starter,2026-08,
+A0652,Lakeview Climate Control 4,partners,growth,2026-08,
+A0653,Eastgate HVAC Services 4,partners,starter,2026-08,
+A0654,Redstone Mechanical 5,partners,growth,2026-08,
+A0655,Granite Electrical 3,partners,pro,2026-08,
+A0656,Oakridge Climate Control 6,outbound,pro,2026-08,
+A0657,Bluewater Pipe & Boiler 3,outbound,growth,2026-08,
+A0658,Cedar Drain Co 4,outbound,pro,2026-08,
+A0659,Oakridge Plumbing 7,outbound,pro,2026-08,
+A0660,Sterling Heating & Cooling 3,outbound,growth,2026-08,
+A0661,Northside Electrical 4,outbound,pro,2026-08,
+A0662,Fairview Heating & Cooling 6,organic,pro,2026-09,
+A0663,Sterling Electrical 9,organic,starter,2026-09,2026-11
+A0664,Silverline Mechanical 8,organic,growth,2026-09,
+A0665,Redstone Air Systems 2,organic,growth,2026-09,
+A0666,Redstone Climate Control 7,organic,starter,2026-09,
+A0667,Sterling Electrical 10,organic,growth,2026-09,
+A0668,Granite Mechanical 5,organic,starter,2026-09,
+A0669,Pinecrest Air Systems 4,organic,growth,2026-09,
+A0670,Sterling Air Systems 6,organic,starter,2026-09,
+A0671,Eastgate Pipe & Boiler 8,organic,starter,2026-09,
+A0672,Redstone Pipe & Boiler 4,organic,starter,2026-09,
+A0673,Northside Air Systems 4,organic,starter,2026-09,
+A0674,Hilltop Air Systems 4,organic,starter,2026-09,
+A0675,Silverline Home Services 7,paid_search,growth,2026-09,
+A0676,Westfield Plumbing 4,paid_search,starter,2026-09,
+A0677,Pinecrest Electrical 3,paid_search,starter,2026-09,
+A0678,Brookside Pipe & Boiler 4,paid_search,starter,2026-09,
+A0679,Ironwood Air Systems 6,paid_search,starter,2026-09,
+A0680,Hilltop Plumbing 2,paid_search,starter,2026-09,
+A0681,Harbor Mechanical 8,paid_search,starter,2026-09,
+A0682,Granite Home Services 3,paid_search,starter,2026-09,
+A0683,Riverbend HVAC Services 5,paid_search,growth,2026-09,
+A0684,Eastgate Home Services 6,partners,starter,2026-09,
+A0685,Eastgate HVAC Services 5,partners,growth,2026-09,
+A0686,Bluewater Mechanical 3,partners,growth,2026-09,
+A0687,Ironwood Pipe & Boiler 7,partners,pro,2026-09,
+A0688,Ironwood Air Systems 7,partners,pro,2026-09,
+A0689,Pinecrest Electrical 4,partners,growth,2026-09,
+A0690,Harbor Air Systems 5,outbound,pro,2026-09,
+A0691,Riverbend Drain Co,outbound,pro,2026-09,
+A0692,Bluewater Air Systems 4,outbound,growth,2026-09,
+A0693,Maple Heating & Cooling 3,outbound,growth,2026-09,
+A0694,Westfield Heating & Cooling 5,organic,growth,2026-10,
+A0695,Granite Climate Control 2,paid_search,starter,2026-10,
+A0696,Pinecrest Air Systems 5,paid_search,growth,2026-10,
+A0697,Bluewater Drain Co 4,paid_search,growth,2026-10,
+A0698,Cedar Air Systems 8,paid_search,starter,2026-10,
+A0699,Oakridge Mechanical,paid_search,starter,2026-10,
+A0700,Sterling Home Services 4,paid_search,growth,2026-10,
+A0701,Brookside Plumbing 5,paid_search,starter,2026-10,
+A0702,Redstone Air Systems 3,partners,pro,2026-10,
+A0703,Maple Drain Co 8,partners,growth,2026-10,2026-11
+A0704,Hilltop HVAC Services 7,partners,growth,2026-10,
+A0705,Sterling Pipe & Boiler 5,partners,starter,2026-10,
+A0706,Ironwood Home Services 4,partners,growth,2026-10,
+A0707,Summit HVAC Services 5,partners,growth,2026-10,
+A0708,Fairview Heating & Cooling 7,partners,starter,2026-10,
+A0709,Eastgate Plumbing 5,outbound,growth,2026-10,
+A0710,Harbor Heating & Cooling 6,outbound,growth,2026-10,
+A0711,Maple Mechanical 5,outbound,growth,2026-10,
+A0712,Maple Plumbing 4,outbound,pro,2026-10,
+A0713,Brookside Air Systems 3,outbound,growth,2026-10,
+A0714,Lakeview Drain Co 5,outbound,growth,2026-10,
+A0715,Westfield Drain Co 5,organic,growth,2026-11,
+A0716,Redstone Heating & Cooling 4,organic,starter,2026-11,
+A0717,Hilltop Climate Control 2,organic,growth,2026-11,
+A0718,Westfield Home Services 5,organic,growth,2026-11,
+A0719,Lakeview Home Services 7,organic,growth,2026-11,
+A0720,Bluewater Climate Control 4,organic,starter,2026-11,
+A0721,Granite Electrical 4,paid_search,growth,2026-11,
+A0722,Silverline Electrical 5,paid_search,pro,2026-11,
+A0723,Ironwood Climate Control 7,paid_search,starter,2026-11,
+A0724,Pinecrest Heating & Cooling 3,paid_search,starter,2026-11,
+A0725,Fairview Mechanical 4,paid_search,starter,2026-11,
+A0726,Granite HVAC Services 4,partners,growth,2026-11,
+A0727,Summit Pipe & Boiler 4,partners,growth,2026-11,
+A0728,Lakeview Mechanical 4,partners,growth,2026-11,
+A0729,Harbor Mechanical 9,outbound,growth,2026-11,
+A0730,Oakridge Electrical 5,outbound,pro,2026-11,
+A0731,Granite Heating & Cooling 3,outbound,starter,2026-11,
+A0732,Granite Air Systems 3,outbound,pro,2026-11,
