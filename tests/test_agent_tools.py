@@ -101,6 +101,6 @@ def test_tool_budget_caps_calls():
     loop = [AIMessage(content="", tool_calls=[call("list_metrics", {}, i)]) for i in range(20)] + [AIMessage(content="done")]
     ag = A.build_agent(model=ScriptedModel(script=loop))
     answer, trace = A.run_agent("loop", agent=ag)
-    executed = [s for s in trace if "budget" not in s["result"]]
+    executed = [s for s in trace if "budget" not in s["result"] and "not run" not in s["result"]]
     assert len(executed) == A.MAX_TOOL_CALLS     # never more than 15 real tool calls
     assert "limit" in answer or answer == "done"

@@ -1,4 +1,4 @@
-"""LangGraph ReAct agent: Claude plus the seven read-only tools.
+"""ReAct agent (LangChain create_agent on the LangGraph runtime): Claude plus the seven read-only tools.
 
 The agent loops: think -> call a tool -> read the result -> think again,
 until it can answer. Every tool call is recorded in a trace so each number
@@ -14,13 +14,13 @@ from langchain_core.messages import AIMessage, HumanMessage, ToolMessage
 from langchain_core.tools import StructuredTool
 from langgraph.checkpoint.memory import MemorySaver
 from langgraph.errors import GraphRecursionError
-from langgraph.prebuilt import create_react_agent
+from langchain.agents import create_agent
 
 import prompts
 import tools as T
 
 MAX_TOOL_CALLS = 15
-MODEL = os.getenv("LLM_MODEL", "claude-sonnet-4-5")
+MODEL = os.getenv("LLM_MODEL", "claude-sonnet-5-5")
 
 
 class ToolBudget:
@@ -76,7 +76,7 @@ def build_agent(model=None):
     d = T.data()
     system = prompts.SYSTEM.format(company=d.company["name"], max_calls=MAX_TOOL_CALLS,
                                    currency=d.company["currency"])
-    return create_react_agent(model, lc_tools(), prompt=system, checkpointer=MemorySaver())
+    return create_agent(model, lc_tools(), system_prompt=system, checkpointer=MemorySaver())
 
 
 def new_thread_id() -> str:
@@ -90,7 +90,7 @@ def trace_from_messages(messages) -> list[dict]:
     for m in messages:
         if isinstance(m, AIMessage):
             for tc in m.tool_calls or []:
-                out = results.get(tc["id"], "")
+                out = results.get(tc["id"], "(not run: the agent was stopped)")
                 steps.append({"tool": tc["name"], "args": tc["args"],
                               "result": out if len(out) < 4000 else out[:4000] + "..."})
     return steps

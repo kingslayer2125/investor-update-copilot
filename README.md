@@ -63,15 +63,19 @@ Exact formulas are in `metrics.py`.
 ```bash
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-cp .env.example .env                                  # add your ANTHROPIC_API_KEY
+cp .env.example .env              # Windows: copy .env.example .env  — then add your ANTHROPIC_API_KEY
 python data/generate_data.py                          # optional: regenerates identical CSVs
 pytest                                                # metric, story and agent tests
 streamlit run app.py
 ```
 
-The Overview and Metrics tabs work without an API key. **Ask the analyst** and **Draft investor update** need `ANTHROPIC_API_KEY`. The model comes from `LLM_MODEL` (default `claude-sonnet-4-5`).
+The Overview and Metrics tabs work without an API key. **Ask the analyst** and **Draft investor update** need `ANTHROPIC_API_KEY`. The model comes from `LLM_MODEL` (default `claude-sonnet-5-5`).
 
 Try asking: *"Why did MRR growth slow in August?"*, *"What drove expansion in May?"*, *"How long is our runway if we pause hiring?"*
+
+**No API key?** On the **Ask the analyst** tab, click **Run tool demo**. It calls the agent's real tools in a fixed order, without the AI, and shows a plain-English finding for each step, so you can see how the three stories are found.
+
+![Tool demo](docs/tool-demo.png)
 
 ## Tests
 

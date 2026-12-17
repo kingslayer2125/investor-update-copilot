@@ -95,9 +95,63 @@ def show_trace(trace):
             st.code(step["result"][:1500], language="json")
 
 
+DEMO_STEPS = [
+    ("What changed? Scan every metric for unusual months", "find_anomalies", {}),
+    ("Story 1: was May's growth from new customers or existing ones?", "mrr_bridge", {"month": "2026-05", "breakdown": "plan"}),
+    ("Story 1: NRR before vs during the add-on launch", "compare_periods",
+     {"metric": "nrr", "period_a_start": "2025-12", "period_a_end": "2026-04", "period_b_start": "2026-05", "period_b_end": "2026-06"}),
+    ("Story 2: is August's churn spike concentrated in one plan?", "compare_periods",
+     {"metric": "logo_churn", "period_a_start": "2025-12", "period_a_end": "2026-07", "period_b_start": "2026-08",
+      "period_b_end": "2026-08", "breakdown": "plan"}),
+    ("Story 2: which customers left in August?", "account_movers", {"month": "2026-08", "movement": "churned", "n": 5}),
+    ("Story 3: what happened to runway when costs jumped?", "get_metric", {"metric": "runway", "start_month": "2026-07", "end_month": "2026-10"}),
+    ("Story 3: runway if the extra hiring cost were paused", "runway_projection", {"monthly_spend_change": -95000}),
+]
+
+
+def tool_demo():
+    """Runs the agent's real tools in a fixed order, with no AI. Shows what the agent works with."""
+    import tools as T
+    st.caption("Scripted demo: these are the agent's real tools and real outputs, called in a fixed order "
+               "without the AI. With an API key, Claude decides these steps itself.")
+    for i, (why, name, args) in enumerate(DEMO_STEPS, 1):
+        out = getattr(T, name)(**args)
+        st.markdown(f"**{i}. {why}**  \n`{name}({', '.join(f'{k}={v!r}' for k, v in args.items())})`")
+        if name == "find_anomalies":
+            out = {**out, "anomalies": out["anomalies"][:6]}
+        st.success(_finding(name, out))
+        st.json(out, expanded=False)
+
+
+def _finding(name, o):
+    """One plain-English line per demo step, computed from the tool output."""
+    pct = lambda v: f"{v * 100:.1f}%"
+    if name == "find_anomalies":
+        return "Most unusual: " + "; ".join(f"{a['series']} in {a['month']}" for a in o["anomalies"][:4])
+    if name == "mrr_bridge":
+        t = o["total"]
+        return (f"May: new ${t['new']:,.0f}, expansion ${t['expansion']:,.0f}, churned ${t['churned']:,.0f}. "
+                f"Expansion by plan: " + ", ".join(f"{p} ${v['expansion']:,.0f}" for p, v in o["by_plan"].items()))
+    if name == "compare_periods" and "by_plan" in o:
+        return "Churn, normal months vs August: " + ", ".join(
+            f"{p} {pct(v['period_a_avg'])} → {pct(v['period_b_avg'])}" for p, v in o["by_plan"].items())
+    if name == "compare_periods":
+        return f"NRR averaged {pct(o['total']['period_a_avg'])} before vs {pct(o['total']['period_b_avg'])} during the launch."
+    if name == "account_movers":
+        return f"{o['accounts_count']} customers left (${-o['total_change']:,.0f} MRR). By plan: {o['count_by_plan']}"
+    if name == "get_metric":
+        return "Runway: " + ", ".join(f"{v['month']} {v['value']:.1f} months" for v in o["values"])
+    if name == "runway_projection":
+        return ("Pausing the extra cost: " + (f"{o['runway_months']} months of runway" if o.get("runway_months")
+                else str(o.get("result"))))
+    return ""
+
+
 with tab_ask:
     if not has_key:
         st.info("Set ANTHROPIC_API_KEY (for example in a .env file) to use the analyst.")
+        if st.button("Run tool demo (no API key needed)"):
+            tool_demo()
     else:
         import agent as A
         if "thread" not in st.session_state:
